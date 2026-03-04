@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Météo</string>
+    <string name="ville_label">Ville :</string>
+    <string name="ville_hint">Entrez une ville</string>
+    <string name="rechercher_meteo">Rechercher la météo</string>
+    <string name="icone_meteo">Icône météo</string>
+
+    <!-- Labels pour list_item_layout -->
+    <string name="min_label">Min:</string>
+    <string name="max_label">MAX:</string>
+    <string name="pression_label">Pression:</string>
+    <string name="humidite_label">Humidité:</string>
+
+    <!-- Exemples (seront remplacés par les vraies données) -->
+    <string name="date_exemple">01/01/2024</string>
+    <string name="temp_exemple">20°C</string>
+    <string name="pression_exemple">1013 hPa</string>
+    <string name="humidite_exemple">65%</string>
+</resources>
